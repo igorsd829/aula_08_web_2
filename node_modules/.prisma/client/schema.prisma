@@ -1,0 +1,14 @@
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Aluno {
+  id    Int    @id @default(autoincrement())
+  nome  String
+  email String @unique
+}

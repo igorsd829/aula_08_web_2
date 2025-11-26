@@ -1,0 +1,26 @@
+{
+  "name": "teste-vitest",
+  "type": "module",
+  "scripts": {
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@prisma/adapter-d1": "^7.0.1",
+    "@prisma/client": "^5.0.0",
+    "express": "^4.21.2",
+    "prisma": "^5.22.0"
+  },
+  "devDependencies": {
+    "supertest": "^6.3.4",
+    "vitest": "^4.0.14"
+  },
+  "version": "1.0.0",
+  "main": "vitest.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
